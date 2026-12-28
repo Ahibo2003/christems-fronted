@@ -1,7 +1,9 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: 'export',
-  basePath: '/christems-frontend',
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  output: "export",
+  basePath: "/christems-fronted",
+  assetPrefix: "/christems-fronted/",
   images: {
     unoptimized: true,
   },
