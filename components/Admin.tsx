@@ -20,7 +20,7 @@ export const Admin = () => {
   const [image, setImage] = useState("/products/crismastree.jpg");
   const [categoryId, setCategoryId] = useState("1");
 
-  const API = "http://127.0.0.1:8000/api/products";
+  const API = "https://christems-backend.onrender.com/api/products";
 
   const loadProducts = async () => {
     try {

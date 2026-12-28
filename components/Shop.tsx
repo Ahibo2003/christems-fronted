@@ -22,7 +22,7 @@ export const Shop = () => {
     const fetchData = async () => {
       try {
         const response = await fetch(
-          `http://127.0.0.1:8000/api/products${
+          `https://christems-backend.onrender.com/api/products${
             filter === "all" ? "" : `?category=${encodeURIComponent(filter)}`
           }`,
         );

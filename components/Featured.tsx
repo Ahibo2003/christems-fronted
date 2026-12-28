@@ -12,7 +12,7 @@ export const Featured = () => {
   useEffect(() => {
     const fetchFeatured = async () => {
       try {
-        const response = await fetch("http://127.0.0.1:8000/api/products");
+        const response = await fetch("https://christems-backend.onrender.com/api/products");
         const data = await response.json();
         const list = Array.isArray(data)
           ? data

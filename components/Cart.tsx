@@ -27,7 +27,7 @@ export const Cart: React.FC = () => {
     }
 
     try {
-      const res = await fetch("http://127.0.0", {
+      const res = await fetch("https://christems-backend.onrender.com/api/products", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
