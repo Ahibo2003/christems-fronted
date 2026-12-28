@@ -45,7 +45,7 @@ export const Register: React.FC = () => {
 
     try {
       // 1. تصحيح الرابط إلى /api/register
-      const response = await fetch("https://christems-backend.onrender.com/api/regester", {
+      const response = await fetch("https://christems-backend.onrender.com/api/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
