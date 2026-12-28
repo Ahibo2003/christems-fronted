@@ -63,7 +63,7 @@ export default function Home() {
 
         {/* صورة بابا نويل مرفوعة قليلاً لإفساح مساحة للجملة في الأسفل */}
         <img
-          src="/christems-frontend/images/santa.jpg"
+          src="/christems-fronted/images/santa.jpg"
           alt="Santa Claus"
           className="absolute bottom-14 left-1/2 -translate-x-1/2 h-[82%] w-auto max-w-none object-contain pointer-events-none select-none"
           style={{
